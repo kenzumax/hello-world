@@ -1,2 +1,3 @@
 # hello-world
 This repository is for practicing the GitHub Flow.
+Hi my name is Kennedy Lamare,I'm a 17 year old passionate kid with a lot of ambition to learn and this year im gonna be lauching my first ever company and that too which makes a lot of money. Most of it is gonna be from an advertising media so yeah I think thats it for now...
